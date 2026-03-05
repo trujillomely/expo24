@@ -1,0 +1,14 @@
+C:\Users\Usuario\source\repos\EXPOTEC DISEÑO FINAL\EXPOTEC DISEÑO FINAL\bin\Debug\EXPOTEC DISEÑO FINAL.exe.config
+C:\Users\Usuario\source\repos\EXPOTEC DISEÑO FINAL\EXPOTEC DISEÑO FINAL\bin\Debug\EXPOTEC DISEÑO FINAL.exe
+C:\Users\Usuario\source\repos\EXPOTEC DISEÑO FINAL\EXPOTEC DISEÑO FINAL\bin\Debug\EXPOTEC DISEÑO FINAL.pdb
+C:\Users\Usuario\source\repos\EXPOTEC DISEÑO FINAL\EXPOTEC DISEÑO FINAL\bin\Debug\IBM.Data.DB2.dll
+C:\Users\Usuario\source\repos\EXPOTEC DISEÑO FINAL\EXPOTEC DISEÑO FINAL\obj\Debug\EXPOTEC DISEÑO FINAL.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\EXPOTEC DISEÑO FINAL\EXPOTEC DISEÑO FINAL\obj\Debug\EXPOTEC_DISEÑO_FINAL.Login.resources
+C:\Users\Usuario\source\repos\EXPOTEC DISEÑO FINAL\EXPOTEC DISEÑO FINAL\obj\Debug\EXPOTEC_DISEÑO_FINAL.FrmPaciente.resources
+C:\Users\Usuario\source\repos\EXPOTEC DISEÑO FINAL\EXPOTEC DISEÑO FINAL\obj\Debug\EXPOTEC_DISEÑO_FINAL.FrmPrincipal.resources
+C:\Users\Usuario\source\repos\EXPOTEC DISEÑO FINAL\EXPOTEC DISEÑO FINAL\obj\Debug\EXPOTEC_DISEÑO_FINAL.Properties.Resources.resources
+C:\Users\Usuario\source\repos\EXPOTEC DISEÑO FINAL\EXPOTEC DISEÑO FINAL\obj\Debug\EXPOTEC DISEÑO FINAL.csproj.GenerateResource.cache
+C:\Users\Usuario\source\repos\EXPOTEC DISEÑO FINAL\EXPOTEC DISEÑO FINAL\obj\Debug\EXPOTEC DISEÑO FINAL.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\EXPOTEC DISEÑO FINAL\EXPOTEC DISEÑO FINAL\obj\Debug\EXPOTEC .5C362128.Up2Date
+C:\Users\Usuario\source\repos\EXPOTEC DISEÑO FINAL\EXPOTEC DISEÑO FINAL\obj\Debug\EXPOTEC DISEÑO FINAL.exe
+C:\Users\Usuario\source\repos\EXPOTEC DISEÑO FINAL\EXPOTEC DISEÑO FINAL\obj\Debug\EXPOTEC DISEÑO FINAL.pdb
